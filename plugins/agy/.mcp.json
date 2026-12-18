@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "agy": {
+      "command": "agy-mcp"
+    }
+  }
+}

@@ -41,7 +41,14 @@ You also need **agy 1.1.15 or newer** on `PATH`, signed in. agy-mcp uses agy's o
 
 ## Use
 
-In Claude Code:
+In Claude Code, install it as a plugin from this fork's marketplace (MCP server, skills, slash commands and the completion-wake hook in one step):
+
+```text
+/plugin marketplace add ymatrix1/agy-mcp
+/plugin install agy@agy-mcp
+```
+
+See [Claude Code marketplace and plugin](doc/marketplace.md). Or register just the server by hand:
 
 ```bash
 claude mcp add agy -- agy-mcp
@@ -75,6 +82,7 @@ agy_run_sync(
 - [Results and failures](doc/results.md): partial results, failure reasons and how to recover
 - [Setup and configuration](doc/setup.md): agy versions, platforms, environment variables, sign-in, HTTP mode, verifying a download
 - [Completion wake for Claude Code](doc/claude-code.md): a hook that wakes Claude when a job finishes, so it does not have to poll
+- [Claude Code marketplace and plugin](doc/marketplace.md): skills, commands and hook, including image understanding, generation and editing
 - [Upgrading](doc/upgrading.md): from v1 and from early v2 releases
 - [AGENTS.md](AGENTS.md): building, testing and contributing
 

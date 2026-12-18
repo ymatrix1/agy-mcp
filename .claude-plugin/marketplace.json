@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agy-mcp",
+  "description": "Hand work to Google's Antigravity CLI (agy) from Claude Code: peer reviews, second opinions and background tasks.",
+  "owner": {
+    "name": "ymatrix1",
+    "url": "https://github.com/ymatrix1"
+  },
+  "plugins": [
+    {
+      "name": "agy",
+      "source": "./plugins/agy",
+      "description": "MCP server, skills, slash commands and a completion-wake hook for delegating work to the Antigravity CLI (agy) as managed background jobs.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": ["agy", "antigravity", "gemini", "mcp", "peer-review", "second-opinion", "delegation"],
+      "category": "development",
+      "homepage": "https://github.com/ymatrix1/agy-mcp"
+    }
+  ]
+}

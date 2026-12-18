@@ -1,0 +1,10 @@
+{
+  "name": "agy",
+  "version": "0.1.0",
+  "description": "Delegate peer reviews, second opinions and self-contained tasks to the Antigravity CLI (agy) through agy-mcp, with a hook that wakes Claude when a background job finishes.",
+  "author": { "name": "ymatrix1", "url": "https://github.com/ymatrix1" },
+  "homepage": "https://github.com/ymatrix1/agy-mcp",
+  "repository": "https://github.com/ymatrix1/agy-mcp",
+  "license": "MIT",
+  "keywords": ["agy", "antigravity", "gemini", "mcp", "peer-review", "delegation"]
+}
