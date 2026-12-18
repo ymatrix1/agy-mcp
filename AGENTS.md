@@ -29,6 +29,7 @@ Module path: `github.com/tphakala/agy-mcp/v2`. Go version: see `go.mod`.
 | `internal/hookinput` | Reads the job id from a client hook payload for `hook-wait`. |
 | `internal/testutil` | Test doubles: fake agy and fake supervisor scripts. |
 | `doc/` | User documentation, indexed by the README's Documentation list. |
+| `.claude-plugin/`, `plugins/agy/` | Fork addition: Claude Code marketplace and the `agy` plugin (`.mcp.json`, `hooks/hooks.json`, `skills/`, `commands/`). No Go code. The hook matcher must match the plugin's tool prefix `mcp__plugin_agy_agy__`; bump `version` in both manifests together; check with `claude plugin validate .` and `claude plugin validate plugins/agy`. Skills describe tools by their bare names, so update them when a tool or failure reason changes. |
 | `rules/` | ruleguard matchers used by golangci-lint (build tag `ruleguard`). |
 
 ## Build, test, lint

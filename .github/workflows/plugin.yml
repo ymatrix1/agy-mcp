@@ -1,0 +1,32 @@
+name: Plugin manifests
+
+on:
+  push:
+    branches: [main]
+    paths: [".claude-plugin/**", "plugins/**"]
+  pull_request:
+    paths: [".claude-plugin/**", "plugins/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JSON parses
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/agy/.claude-plugin/plugin.json plugins/agy/.mcp.json plugins/agy/hooks/hooks.json; do
+            jq empty "$f"
+          done
+      - name: Versions match
+        run: |
+          a=$(jq -r '.plugins[0].version' .claude-plugin/marketplace.json)
+          b=$(jq -r '.version' plugins/agy/.claude-plugin/plugin.json)
+          test "$a" = "$b" || { echo "version mismatch: $a vs $b"; exit 1; }
+      - name: Skills have frontmatter
+        run: |
+          for f in plugins/agy/skills/*/SKILL.md; do
+            head -1 "$f" | grep -qx -- '---' && grep -q '^name:' "$f" && grep -q '^description:' "$f" || { echo "bad frontmatter: $f"; exit 1; }
+          done

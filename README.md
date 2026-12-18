@@ -15,6 +15,27 @@
 
 An MCP (Model Context Protocol) server that wraps the [Antigravity CLI](https://antigravity.google) (`agy`), so any MCP client (Claude Code, Cursor, Cline and others) can hand work to `agy` and collect the result: peer reviews, second opinions, research, or a self-contained task running in the background.
 
+> **Fork notice.** This is a fork of [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) that adds a Claude Code plugin marketplace. The Go server is unchanged and still comes from upstream (binaries, Homebrew tap and Go module are upstream's). Badges and sponsorship below refer to upstream.
+
+## Claude Code plugin
+
+Install the server, skills, slash commands and the completion-wake hook in two commands:
+
+```text
+/plugin marketplace add ymatrix1/agy-mcp
+/plugin install agy@agy-mcp
+```
+
+| You get | What it does |
+|---|---|
+| Skills | `agy-peer-review` (second opinions), `agy-delegate` (background tasks), `agy-recover` (failures, partial results, quota), `agy-media` (images), `agy-setup` (install and troubleshooting) |
+| Commands | `/agy:review`, `/agy:image`, `/agy:doctor` |
+| Hook | Wakes Claude when a background job finishes, so it never polls |
+
+**Images.** agy can describe, generate and edit images. The tools take only a text prompt, so the skill passes absolute file paths in it. Verified on agy 1.6.0; audio and video input are untested. Details in [the plugin guide](doc/marketplace.md).
+
+You still need `agy-mcp` and a signed-in `agy` on `PATH` (see [Install](#install)); run `/agy:doctor` to check.
+
 ## Why
 
 Driving `agy` from a shell for automation has two recurring problems. `agy -p` reads stdin even when the prompt is on the command line, so it blocks forever on a pipe that never closes. And a review can run for many minutes, which outlives a client's tool-call timeout and leaves nothing to recover.
@@ -41,14 +62,7 @@ You also need **agy 1.1.15 or newer** on `PATH`, signed in. agy-mcp uses agy's o
 
 ## Use
 
-In Claude Code, install it as a plugin from this fork's marketplace (MCP server, skills, slash commands and the completion-wake hook in one step):
-
-```text
-/plugin marketplace add ymatrix1/agy-mcp
-/plugin install agy@agy-mcp
-```
-
-See [Claude Code marketplace and plugin](doc/marketplace.md). Or register just the server by hand:
+In Claude Code, the [plugin](#claude-code-plugin) is the easiest route. To register just the server by hand instead:
 
 ```bash
 claude mcp add agy -- agy-mcp
