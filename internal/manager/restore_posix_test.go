@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // startFakeLiveSupervisor starts a real, long-lived process to stand in for a

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // TestListModelsIncludesStderrOnError: when `agy models` fails, the error must

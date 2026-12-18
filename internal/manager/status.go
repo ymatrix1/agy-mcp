@@ -16,8 +16,8 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/streamjson"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/streamjson"
 )
 
 // maxReadBytes caps how much of a job's out/err file is read into memory, so a

@@ -10,9 +10,8 @@ The plugin registers an MCP server named `agy` that runs the `agy-mcp` binary. T
 ## Steps
 
 1. Check both binaries: `agy-mcp doctor` (it checks agy, its version, the state directory and sign-in). If `agy-mcp` is not found, install it:
-   - macOS/Linux: `brew install tphakala/tap/agy-mcp`
-   - Any OS with Go 1.27+: `go install github.com/tphakala/agy-mcp/v2@latest`
-   - Or a release archive from https://github.com/tphakala/agy-mcp/releases
+   - Any OS with Go 1.27+: `go install github.com/ymatrix1/agy-mcp/v2@main`
+   - Or a release archive from https://github.com/ymatrix1/agy-mcp/releases
 2. If agy is missing or not signed in, ask the user to run `agy login` themselves. Sign-in is interactive and must not be done on their behalf.
 3. Restart Claude Code (or run `/mcp`) so the `agy` server connects, then call `list_models` to confirm the tools respond.
 4. If runs hang at startup, agy is launching slow MCP servers from its own `mcp_config.json`; suggest a per-server `timeout` there.

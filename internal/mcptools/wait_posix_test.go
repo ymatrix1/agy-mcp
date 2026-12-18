@@ -8,8 +8,8 @@ import (
 	"time"
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 func TestAgyWaitReturnsResult(t *testing.T) {

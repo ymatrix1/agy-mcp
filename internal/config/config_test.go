@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // fakeAgyOnPath puts an executable named "agy" on PATH and clears the path

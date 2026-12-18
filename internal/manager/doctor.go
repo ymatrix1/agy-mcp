@@ -9,9 +9,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/tphakala/agy-mcp/v2/internal/agyver"
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/agyver"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
 )
 
 // Check names, shared by each check and its tests (see doctor_test.go, which
@@ -182,7 +182,7 @@ func adcAuthOn(v string) bool {
 
 // signInDocURL is the sign-in documentation the ADC warnings refer to. It is a
 // web address because an installed binary has no doc directory next to it.
-const signInDocURL = "https://github.com/tphakala/agy-mcp/blob/main/doc/setup.md#sign-in"
+const signInDocURL = "https://github.com/ymatrix1/agy-mcp/blob/main/doc/setup.md#sign-in"
 
 // checkADCEnv flags two environment mistakes around ADC sign-in. It never
 // FAILs, because the environment doctor sees may not be the server's, so it

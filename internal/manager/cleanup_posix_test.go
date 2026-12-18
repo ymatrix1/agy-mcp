@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // failUpdateStore wraps a real store but fails UpdateMeta whenever failUpdateMeta is

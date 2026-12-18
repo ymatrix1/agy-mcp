@@ -11,7 +11,7 @@ becomes a disk-backed job: the server spawns a detached supervisor (`agy-mcp run
 runs `agy -p --output-format stream-json` and mirrors its output into the job directory. Status is
 derived from those files, so a job survives a server restart.
 
-Module path: `github.com/tphakala/agy-mcp/v2`. Go version: see `go.mod`.
+Module path: `github.com/ymatrix1/agy-mcp/v2`. Go version: see `go.mod`.
 
 ## Layout
 

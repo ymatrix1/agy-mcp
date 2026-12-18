@@ -33,9 +33,6 @@ jobs:
           args: release --clean
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Scoped write deploy key for tphakala/homebrew-tap; GoReleaser's brews
-          # step pushes the regenerated formula over SSH with it (no PAT needed).
-          HOMEBREW_TAP_DEPLOY_KEY: ${{ secrets.HOMEBREW_TAP_DEPLOY_KEY }}
       # One build provenance attestation per archive named in GoReleaser's
       # checksums file; verify a download with `gh attestation verify`.
       - uses: actions/attest-build-provenance@v4

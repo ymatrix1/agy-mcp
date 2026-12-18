@@ -9,7 +9,7 @@ import (
 	"os"
 	"syscall"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
 )
 
 // checkPrivateDir applies the owner and mode rule to one directory. With

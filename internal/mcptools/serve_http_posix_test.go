@@ -11,9 +11,9 @@ import (
 	"time"
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // TestHTTPShutdownEndsBlockedWait pins issue #255 end to end over the real HTTP

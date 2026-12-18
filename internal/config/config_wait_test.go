@@ -3,7 +3,7 @@ package config
 import (
 	"testing"
 
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // TestResolveWaitNeedsNoAgy: ResolveWait must succeed with no agy anywhere on

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
 )
 
 // TestToStartRequestRejectsExcessiveTimeout: a client timeout is validated

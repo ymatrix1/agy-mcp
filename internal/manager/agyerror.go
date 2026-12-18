@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
 )
 
 // agyErrorPrefix opens agy's structured error line on stderr (issue #183).

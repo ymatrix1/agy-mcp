@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tphakala/agy-mcp/v2/internal/agyver"
+	"github.com/ymatrix1/agy-mcp/v2/internal/agyver"
 )
 
 // WaitDelay fires when agy answered and exited but a descendant kept the output

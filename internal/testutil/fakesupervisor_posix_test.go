@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/streamjson"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/streamjson"
 )
 
 // runSupervisor executes the fake supervisor the way the manager does

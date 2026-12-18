@@ -16,11 +16,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
-	"github.com/tphakala/agy-mcp/v2/internal/streamjson"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/streamjson"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 func jsonMarshalForTest(v any) ([]byte, error) { return json.MarshalIndent(v, "", "  ") }

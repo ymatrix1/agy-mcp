@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
 )
 
 // doctorMain runs the `agy-mcp doctor` preflight: it resolves configuration,

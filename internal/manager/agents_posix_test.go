@@ -10,8 +10,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // TestListAgentsToleratesWaitDelay mirrors TestListModelsToleratesWaitDelay for

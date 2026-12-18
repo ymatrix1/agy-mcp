@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 func geminiUsage(remaining float64) []testutil.FakeQuotaGroup {

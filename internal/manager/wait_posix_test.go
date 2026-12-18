@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/testutil"
+	"github.com/ymatrix1/agy-mcp/v2/internal/testutil"
 )
 
 // waitManager builds a Manager whose jobs run the given fake agy under a fake

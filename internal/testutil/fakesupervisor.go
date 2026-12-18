@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
 )
 
 // FakeSupervisor configures a stand-in supervisor script for tests.

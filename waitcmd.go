@@ -11,8 +11,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/config"
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/config"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
 )
 
 // waitJobMain implements "agy-mcp wait-job [-timeout 1h] <job_id>": block

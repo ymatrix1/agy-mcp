@@ -6,14 +6,14 @@
   <a href="https://github.com/ymatrix1/agy-mcp/actions/workflows/ci.yml"><img src="https://github.com/ymatrix1/agy-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/ymatrix1/agy-mcp/actions/workflows/codeql.yml"><img src="https://github.com/ymatrix1/agy-mcp/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
   <a href="https://github.com/ymatrix1/agy-mcp/tags"><img src="https://img.shields.io/github/v/tag/ymatrix1/agy-mcp?label=version&sort=semver" alt="Version"></a>
-  <a href="https://pkg.go.dev/github.com/tphakala/agy-mcp/v2"><img src="https://pkg.go.dev/badge/github.com/tphakala/agy-mcp/v2.svg" alt="Go Reference"></a>
+  <a href="https://pkg.go.dev/github.com/ymatrix1/agy-mcp/v2"><img src="https://pkg.go.dev/badge/github.com/ymatrix1/agy-mcp/v2.svg" alt="Go Reference"></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/ymatrix1/agy-mcp" alt="License: MIT"></a>
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Protocol-00ADD8" alt="MCP Spec"></a>
 </p>
 
 An MCP (Model Context Protocol) server that wraps the [Antigravity CLI](https://antigravity.google) (`agy`), so any MCP client (Claude Code, Cursor, Cline and others) can hand work to `agy` and collect the result: peer reviews, second opinions, research, or a self-contained task running in the background.
 
-> **Fork notice.** This is a fork of [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) that adds a Claude Code plugin marketplace. The Go server is unchanged and still comes from upstream (binaries, Homebrew tap and Go module are upstream's). The Go Reference badge and the Sponsor section refer to upstream.
+> **Fork notice.** This is a fork of [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) that adds a Claude Code plugin marketplace. The Go module path is renamed to `github.com/ymatrix1/agy-mcp/v2`; the server code is otherwise upstream's. There is no Homebrew tap for this fork: install with `go install` or from this repo's releases. Upstream sponsorship is not carried over.
 
 ## Claude Code plugin
 
@@ -50,11 +50,10 @@ agy-mcp runs each prompt as a managed background job instead:
 ## Install
 
 ```bash
-brew install tphakala/tap/agy-mcp                 # macOS, Linux
-go install github.com/tphakala/agy-mcp/v2@latest  # Linux, macOS, Windows; needs Go 1.27 or newer
+go install github.com/ymatrix1/agy-mcp/v2@main  # Linux, macOS, Windows; needs Go 1.27 or newer
 ```
 
-Prebuilt binaries for Linux, macOS and Windows are on the [releases page](https://github.com/tphakala/agy-mcp/releases).
+Prebuilt binaries for Linux, macOS and Windows are on the [releases page](https://github.com/ymatrix1/agy-mcp/releases).
 
 You also need **agy 1.1.15 or newer** on `PATH`, signed in. agy-mcp uses agy's own sign-in; for hosts without a browser see [Sign-in](doc/setup.md#sign-in). Run `agy-mcp doctor` to check the setup.
 
@@ -97,12 +96,6 @@ agy_run_sync(
 - [Claude Code marketplace and plugin](doc/marketplace.md): skills, commands and hook, including image understanding, generation and editing
 - [Upgrading](doc/upgrading.md): from v1 and from early v2 releases
 - [AGENTS.md](AGENTS.md): building, testing and contributing
-
-## Sponsor
-
-agy-mcp is maintained in my own time. If it is useful to you or your project, you can support continued maintenance through GitHub Sponsors; sponsorship is entirely optional and never gates any feature.
-
-[![Sponsor on GitHub](https://img.shields.io/github/sponsors/tphakala?logo=githubsponsors&color=ea4aaa&label=Sponsor%20%40tphakala)](https://github.com/sponsors/tphakala)
 
 ## License
 

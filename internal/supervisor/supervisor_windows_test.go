@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/jobstore"
+	"github.com/ymatrix1/agy-mcp/v2/internal/jobstore"
 )
 
 // comspec is the cmd.exe interpreter used to drive the fake agy commands. The

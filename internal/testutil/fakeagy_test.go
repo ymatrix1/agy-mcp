@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/streamjson"
+	"github.com/ymatrix1/agy-mcp/v2/internal/streamjson"
 )
 
 // The fake emits a stream-json event stream, not bare text: the response shows

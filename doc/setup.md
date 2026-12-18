@@ -34,16 +34,14 @@ agy-mcp builds and runs on Linux, macOS and Windows. Serving over stdio and HTTP
 
 ## Installing
 
-Homebrew installs the prebuilt release binary (macOS and Linux, amd64 and arm64) from [tphakala/homebrew-tap](https://github.com/tphakala/homebrew-tap). The formula is regenerated on every release, so `brew upgrade agy-mcp` tracks new versions as they ship.
-
-Building from source needs Go 1.27 or newer. The module path carries a `/v2` suffix, as Go requires for a major version. `go install github.com/tphakala/agy-mcp@latest` still resolves, but to the last v1 release.
+Building from source needs Go 1.27 or newer. The module path carries a `/v2` suffix, as Go requires for a major version. Install with `go install github.com/ymatrix1/agy-mcp/v2@main`.
 
 ### Verify a release download
 
 Release archives published after v2.13.0 carry a GitHub build provenance attestation that ties each archive to the release workflow run that built it. Verify a downloaded archive (a `.tar.gz`, or a `.zip` for Windows) with the GitHub CLI, replacing `<archive>` with its file name:
 
 ```bash
-gh attestation verify <archive> --repo tphakala/agy-mcp --signer-workflow tphakala/agy-mcp/.github/workflows/release.yml
+gh attestation verify <archive> --repo ymatrix1/agy-mcp --signer-workflow ymatrix1/agy-mcp/.github/workflows/release.yml
 ```
 
 Each release also lists the SHA-256 of every archive in `checksums.txt`.

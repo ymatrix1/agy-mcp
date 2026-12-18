@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/manager"
+	"github.com/ymatrix1/agy-mcp/v2/internal/manager"
 )
 
 // TestStatusOutputStepProgress pins the wire shape of the progress fields: step

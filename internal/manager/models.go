@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/tphakala/agy-mcp/v2/internal/proc"
+	"github.com/ymatrix1/agy-mcp/v2/internal/proc"
 )
 
 // listModelsTimeout bounds `agy models`, and listModelsKillGrace bounds how long
